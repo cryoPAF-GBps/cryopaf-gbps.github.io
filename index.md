@@ -13,8 +13,9 @@ The cryoPAF Galactic Bulge pulsar survey (GBps) is a deep survey covering the co
 ## Navigation & Resources
 
 * **[Collaboration Policies & Guidelines](policies.md)** — Rules and expectations regarding communication, subproject registration, data sharing, and authorship.
+* **[Team members](members.md)** — Current members of the surveys.
 * **[Active Subprojects](https://docs.google.com/spreadsheets/d/1AHflFR50oiXaD5oX-Vs6iLs8YyKNJDtbmWuI8caedUo/edit?usp=sharing)** — Directory of ongoing analyses, working groups, and lead investigators.
-* **[GitHub Organization](https://github.com/cryoPAF-GBps)** — Access our shared repositories, analysis pipelines, and issue trackers *(update with your organization URL)*.
+* **[GitHub Organization](https://github.com/cryoPAF-GBps)** — Access our shared repositories, analysis pipelines, and issue trackers.
 * **[NUMBAT Pulsar Catalog](numbat/)** — This link will take you to the catalog of pulsar discoveries from this survey.
 
 ## Getting Started for New Members
