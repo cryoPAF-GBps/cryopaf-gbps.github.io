@@ -139,6 +139,34 @@
     "obs_band": "CryoPAF-High",
     "snr": "13.62",
     "pipeline": "Peasoup"
+  },
+  {
+    "psrj": "J1759-2421",
+    "ra_deg": 269.75,
+    "dec_deg": -24.35,
+    "period_ms": 395.51,
+    "dm": 391,
+    "disc_date": "",
+    "project": "GBPS",
+    "png": "assets/plots/GBPS13_cand1.png",
+    "obs_date": "2026-09-16",
+    "obs_band": "CryoPAF-High",
+    "snr": "17.06",
+    "pipeline": "Peasoup"
+  },
+  {
+    "psrj": "J1805-2444",
+    "ra_deg": 271.25,
+    "dec_deg": -24.73,
+    "period_ms": 661.46,
+    "dm": 275,
+    "disc_date": "",
+    "project": "GBPS",
+    "png": "assets/plots/GBPS13_cand2.png",
+    "obs_date": "2026-09-16",
+    "obs_band": "CryoPAF-High",
+    "snr": "19.16",
+    "pipeline": "Peasoup"
   }
 
 
