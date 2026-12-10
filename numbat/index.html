@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,8 +15,20 @@
 <header class="page-header">
   <div class="header-inner">
     <h1 class="title">NUMBAT</h1>
-    <p class="subtitle">New Ultra deep survey of Millisecond pulsars in the Bulge using Array-based radio Telescopes — discoveries from the Murriyang (Parkes) and MeerKAT bulge surveys.</p>
-    <p class="data-link">Raw catalog data: <a href="data.json">data.json</a> · Plain HTML table: <a href="plain.html">plain.html</a></p>
+
+    <p class="subtitle">
+      New Ultra deep survey of Millisecond pulsars in the Bulge using Array-based radio Telescopes — discoveries from the Murriyang (Parkes) and MeerKAT bulge surveys.
+    </p>
+
+    <p class="maintainer">
+      Maintained by
+      <a href="mailto:pranav.limaye@cnrs-orleans.fr">Pranav Limaye</a>
+    </p>
+
+    <p class="data-link">
+      Raw catalog data: <a href="data.json">data.json</a>
+      · Plain HTML table: <a href="plain.html">plain.html</a>
+    </p>
   </div>
 </header>
 
@@ -24,6 +37,7 @@
   <section class="stats-bar" id="stats-bar" aria-label="Discovery statistics">
     <!-- populated by app.js -->
   </section>
+
   <p class="last-updated" id="last-updated"></p>
 
   <nav class="tabs" role="tablist">
@@ -34,6 +48,7 @@
   <section id="graph-panel" class="panel">
     <div class="graph-layout">
       <div id="scatter" class="scatter"></div>
+
       <div class="graph-controls">
         <label>
           <span>x-axis</span>
@@ -44,6 +59,7 @@
             <option value="dec_deg">Dec (deg)</option>
           </select>
         </label>
+
         <label>
           <span>y-axis</span>
           <select id="y-axis-select">
@@ -53,10 +69,12 @@
             <option value="dec_deg">Dec (deg)</option>
           </select>
         </label>
+
         <label class="checkbox-row">
           <input type="checkbox" id="log-x" checked>
           <span>log-x</span>
         </label>
+
         <label class="checkbox-row">
           <input type="checkbox" id="log-y">
           <span>log-y</span>
@@ -72,6 +90,7 @@
         <div id="toggle-columns-menu" class="toggle-columns-menu hidden"></div>
       </div>
     </div>
+
     <div class="table-scroll">
       <table id="catalog-table">
         <thead>
@@ -81,7 +100,10 @@
         <tbody id="table-body"></tbody>
       </table>
     </div>
-    <p class="table-footnote">Click any row — or a point on the scatter plot in the Graph tab — to view the candidate's diagnostic plot and parameters.</p>
+
+    <p class="table-footnote">
+      Click any row — or a point on the scatter plot in the Graph tab — to view the candidate's diagnostic plot and parameters.
+    </p>
   </section>
 
 </main>
@@ -89,15 +111,21 @@
 <div id="modal-overlay" class="modal-overlay hidden">
   <div class="modal">
     <button id="modal-close" class="modal-close" aria-label="Close">&times;</button>
+
     <h2 id="modal-title"></h2>
+
     <div class="modal-body">
       <div class="modal-image-wrap">
         <img id="modal-image" alt="Discovery diagnostic plot">
-        <p id="modal-image-missing" class="image-missing hidden">Diagnostic plot not yet added.</p>
+        <p id="modal-image-missing" class="image-missing hidden">
+          Diagnostic plot not yet added.
+        </p>
       </div>
+
       <div class="modal-details">
         <h3>Pulsar parameters</h3>
         <dl id="modal-params"></dl>
+
         <h3>Discovery details</h3>
         <dl id="modal-discovery"></dl>
       </div>
@@ -107,5 +135,6 @@
 
 <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
 <script src="app.js"></script>
+
 </body>
 </html>
